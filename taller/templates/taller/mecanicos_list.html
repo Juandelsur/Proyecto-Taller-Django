@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lista de Mecánicos</title>
+</head>
+<body>
+    <h1>Mecánicos</h1>
+    <ul>
+        {% for mecanico in mecanicos %}
+            <li>{{ mecanico.nombre }} - {{ mecanico.contacto }} - {{ mecanico.especialidad }}</li>
+        {% empty %}
+            <li>No hay mecánicos registrados.</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>

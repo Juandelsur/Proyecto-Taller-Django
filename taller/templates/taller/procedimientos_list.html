@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lista de Procedimientos</title>
+</head>
+<body>
+    <h1>Procedimientos</h1>
+    <ul>
+        {% for procedimiento in procedimientos %}
+            <li>{{ procedimiento.nombre }} - {{ procedimiento.descripcion }}<br>
+                Mecánico: {{ procedimiento.mecanico.nombre }}<br>
+                Vehículo: {{ procedimiento.vehiculo.patente }}
+            </li>
+        {% empty %}
+            <li>No hay procedimientos registrados.</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
